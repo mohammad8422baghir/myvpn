@@ -49,4 +49,15 @@
     <color name="md_theme_shadow">#000000</color>
     <color name="md_theme_surfaceTint">#C0C0C0</color>
     <color name="md_theme_scrim">#000000</color>
+    <!-- Vexa theme colors (dark) -->
+    <color name="vexa_bg">#0E1116</color>
+    <color name="vexa_card">#1A2030</color>
+    <color name="vexa_stroke">#2A3550</color>
+    <color name="vexa_text">#FFFFFF</color>
+    <color name="vexa_text2">#8C97AC</color>
+    <color name="vexa_accent">#3B82F6</color>
+    <color name="vexa_green">#22C55E</color>
+    <color name="vexa_green_bg">#10391F</color>
+    <color name="vexa_red">#EF4444</color>
+    <color name="vexa_overlay">#E60E1116</color>
 </resources>
